@@ -2,9 +2,9 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "C++17: Build and Run",
+      "label": "C++17: Build and Run current file",
       "type": "shell",
-      "command": "/usr/bin/clang++ -std=c++17 -Wall -Wextra -Wpedantic -g main.cpp -o main && ./main",
+      "command": "mkdir -p build && /usr/bin/clang++ -std=c++17 -Wall -Wextra -Wpedantic -g \"${file}\" -o \"build/${fileBasenameNoExtension}\" && \"./build/${fileBasenameNoExtension}\"",
       "options": {
         "cwd": "${workspaceFolder}"
       },

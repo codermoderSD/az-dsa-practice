@@ -1,3 +1,6 @@
-# Build output from the "C++17: Build and Run" task
+# Compiled programs and debug info from the Build and Run task
+/build/
+
+# Older build output from before the build/ folder existed
 /main
 /main.dSYM/
